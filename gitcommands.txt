@@ -1,3 +1,6 @@
 git = checks if git is installed in the laptop. see git help -a.
 git init = makes the folder to start using git. DONE ONLY ONCE.
 git add . = adds all files in the folder to be tracked by git.
+git commit -m "first commit" = adds a message/tag to your changes
+git config --global user.email "your email from github" this is done ONCE
+git config--global user.name "your username from gihubprofile" username not name this is also done once.
